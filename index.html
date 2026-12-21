@@ -2,9 +2,26 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <title>GameLane — Play Free Browser Games Online</title>
+  <meta name="description" content="Play free browser games online at GameLane, including arcade, puzzle, action, and endless games. No downloads and no accounts — just click and play." />
+  <link rel="canonical" href="https://gamelane.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GameLane" />
+  <meta property="og:title" content="GameLane — Play Free Browser Games Online" />
+  <meta property="og:description" content="Play free browser games online at GameLane, including arcade, puzzle, action, and endless games. No downloads and no accounts — just click and play." />
+  <meta property="og:url" content="https://gamelane.app/" />
+  <meta property="og:image" content="https://gamelane.app/assets/og/home.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GameLane — Play Free Browser Games Online" />
+  <meta name="twitter:description" content="Play free browser games online at GameLane, including arcade, puzzle, action, and endless games. No downloads and no accounts — just click and play." />
+  <meta name="twitter:image" content="https://gamelane.app/assets/og/home.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"GameLane","url":"https://gamelane.app/","description":"Play free browser games online at GameLane, including arcade, puzzle, action, and endless games. No downloads and no accounts — just click and play.","inLanguage":"en"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Free Browser Games on GameLane","itemListElement":[{"@type":"ListItem","position":1,"name":"Amazon Adventures","url":"https://gamelane.app/games/Amazon-Adventures.html"},{"@type":"ListItem","position":2,"name":"Astro Dash","url":"https://gamelane.app/games/astro-dash.html"},{"@type":"ListItem","position":3,"name":"Breakout","url":"https://gamelane.app/games/breakout.html"},{"@type":"ListItem","position":4,"name":"Flappy Bird","url":"https://gamelane.app/games/flappy.html"},{"@type":"ListItem","position":5,"name":"Maze Muncher","url":"https://gamelane.app/games/maze-muncher.html"},{"@type":"ListItem","position":6,"name":"Memory Match","url":"https://gamelane.app/games/memory.html"},{"@type":"ListItem","position":7,"name":"Metro Rush","url":"https://gamelane.app/games/metro-rush.html"},{"@type":"ListItem","position":8,"name":"Ring Rumble","url":"https://gamelane.app/games/ring-rumble.html"},{"@type":"ListItem","position":9,"name":"Snake","url":"https://gamelane.app/games/snake.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are the games on GameLane free to play?","acceptedAnswer":{"@type":"Answer","text":"Yes. GameLane offers free browser games that you can play online without downloading an app or paying a fee."}},{"@type":"Question","name":"Do I need an account to play games on GameLane?","acceptedAnswer":{"@type":"Answer","text":"No account is needed. Choose a game, open its page, and start playing right in your browser."}},{"@type":"Question","name":"Can I play GameLane games on a phone or tablet?","acceptedAnswer":{"@type":"Answer","text":"Yes. GameLane games run in modern web browsers, so you can play on a desktop, laptop, tablet, or phone."}},{"@type":"Question","name":"How do I find a specific browser game?","acceptedAnswer":{"@type":"Answer","text":"Use the search box or genre filters at the top of the page, or browse the Game Directory to open any game directly."}}]}</script>
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GameLane — Play Instantly</title>
-  <meta name="description" content="A collection of free browser games. No downloads, no accounts — just play." />
+  
+  
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet" />
@@ -442,6 +459,22 @@
     .filter-btn {
       transition: all 0.25s ease;
     }
+  
+    /* SEO content section */
+    .info-section { padding: 2.5rem 0 3.5rem; }
+    .info-section h2 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.25rem, 3vw, 1.65rem); margin-bottom: 0.75rem; }
+    .info-section h3 { font-size: 1.05rem; margin: 1.25rem 0 0.4rem; color: var(--text); }
+    .info-section p { color: var(--text-muted); margin-bottom: 0.85rem; line-height: 1.7; }
+    .info-block { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin-top: 1.25rem; }
+    .game-directory { list-style: none; display: grid; gap: 0.6rem; margin-top: 0.75rem; }
+    .game-directory li { color: var(--text-muted); line-height: 1.55; padding-left: 1rem; border-left: 2px solid var(--accent); }
+    .game-directory a { color: var(--text); font-weight: 600; text-decoration: none; }
+    .game-directory a:hover { color: var(--accent-2); }
+    .faq-item { border-top: 1px solid var(--border); padding: 0.9rem 0; }
+    .faq-item:first-of-type { border-top: 0; }
+    .faq-item h3 { margin: 0 0 0.35rem; }
+    .faq-item p { margin-bottom: 0; }
+
   </style>
 </head>
 <body>
@@ -468,8 +501,8 @@
   <main>
     <section class="hero">
       <div class="container">
-        <h1>Play instantly.<br/><span>No downloads.</span></h1>
-        <p class="hero-sub">Free browser games that just work. Click and play.</p>
+        <h1>Play Free Browser Games Online<br/><span>No downloads. No accounts.</span></h1>
+        <p class="hero-sub">Play free arcade, puzzle, action, and endless browser games instantly online.</p>
       </div>
     </section>
 
@@ -477,7 +510,7 @@
       <div class="container">
         <div class="section-header">
           <h2>All Games</h2>
-          <span class="game-count" id="game-count">0 games</span>
+          <span class="game-count" id="game-count">9 games</span>
         </div>
 
         <div class="filters" id="filters">
@@ -491,6 +524,46 @@
         </div>
       </div>
     </section>
+
+    <!-- SEO_INFO_START -->
+    <section class="info-section" aria-labelledby="free-browser-games">
+      <div class="container">
+        <div class="info-block">
+          <h2 id="free-browser-games">Free Browser Games Online</h2>
+          <p>GameLane is a free browser game arcade built for instant play. Open any game and start playing in your browser — no downloads, no accounts, and no installs. Every game page loads on its own and includes simple on-screen controls so you can jump in right away.</p>
+          <h3>Arcade, Puzzle and Action Games</h3>
+          <p>Choose from classic arcade games like Snake, Breakout, and Flappy Bird, puzzle games like Memory Match, action games like Ring Rumble, and endless runners like Metro Rush and Astro Dash. Each game runs in a modern web browser on desktop and mobile.</p>
+          <h3>Play Instantly With No Downloads</h3>
+          <p>Use the search box and genre filters at the top of the page to find a game quickly, then click any card to play. When you finish a game, use the back link to return to GameLane and pick another free browser game.</p>
+        </div>
+
+        <div class="info-block">
+          <h2 id="game-directory">All Free Browser Games on GameLane</h2>
+          <ul class="game-directory" id="game-directory-list">
+<!-- GAME_DIRECTORY_START -->
+      <li><a href="games/Amazon-Adventures.html">Amazon Adventures</a> — Explore the rainforest, collect acorns, and complete levels in this platform adventure.</li>
+      <li><a href="games/astro-dash.html">Astro Dash</a> — Race through a space station as an astronaut. Switch lanes, jump obstacles, collect energy orbs.</li>
+      <li><a href="games/breakout.html">Breakout</a> — Break all the bricks with your paddle and ball. Don't let the ball fall!</li>
+      <li><a href="games/flappy.html">Flappy Bird</a> — Tap to flap through the pipes. Simple controls, hard to master.</li>
+      <li><a href="games/maze-muncher.html">Maze Muncher</a> — Eat all the dots in the maze. Avoid the chasers!</li>
+      <li><a href="games/memory.html">Memory Match</a> — Flip cards and find matching pairs. How fast can you clear the board?</li>
+      <li><a href="games/metro-rush.html">Metro Rush</a> — Sprint down the tracks. Dodge trains, grab coins, don't get caught!</li>
+      <li><a href="games/ring-rumble.html">Ring Rumble</a> — One-on-one arena fight. Punch, kick, block. KO your rival!</li>
+      <li><a href="games/snake.html">Snake</a> — Classic snake game. Eat the food, grow longer, don't hit the walls or yourself.</li>
+<!-- GAME_DIRECTORY_END -->
+          </ul>
+        </div>
+
+        <div class="info-block">
+          <h2 id="gamelane-faq">GameLane FAQ</h2>
+        <div class="faq-item"><h3>Are the games on GameLane free to play?</h3><p>Yes. GameLane offers free browser games that you can play online without downloading an app or paying a fee.</p></div>
+        <div class="faq-item"><h3>Do I need an account to play games on GameLane?</h3><p>No account is needed. Choose a game, open its page, and start playing right in your browser.</p></div>
+        <div class="faq-item"><h3>Can I play GameLane games on a phone or tablet?</h3><p>Yes. GameLane games run in modern web browsers, so you can play on a desktop, laptop, tablet, or phone.</p></div>
+        <div class="faq-item"><h3>How do I find a specific browser game?</h3><p>Use the search box or genre filters at the top of the page, or browse the Game Directory to open any game directly.</p></div>
+        </div>
+      </div>
+    </section>
+    <!-- SEO_INFO_END -->
   </main>
 
   <footer class="footer">

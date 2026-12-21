@@ -8,9 +8,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <title>Metro Rush – Play Free Online Endless Runner | GameLane</title>
+  <meta name="description" content="Sprint down the tracks, dodge trains, and grab coins in Metro Rush, a free endless runner game on GameLane. Play instantly in your browser with no download." />
+  <link rel="canonical" href="https://gamelane.app/games/metro-rush.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GameLane" />
+  <meta property="og:title" content="Metro Rush – Play Free Online Endless Runner | GameLane" />
+  <meta property="og:description" content="Sprint down the tracks, dodge trains, and grab coins in Metro Rush, a free endless runner game on GameLane. Play instantly in your browser with no download." />
+  <meta property="og:url" content="https://gamelane.app/games/metro-rush.html" />
+  <meta property="og:image" content="https://gamelane.app/assets/og/metro-rush.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Metro Rush – Play Free Online Endless Runner | GameLane" />
+  <meta name="twitter:description" content="Sprint down the tracks, dodge trains, and grab coins in Metro Rush, a free endless runner game on GameLane. Play instantly in your browser with no download." />
+  <meta name="twitter:image" content="https://gamelane.app/assets/og/metro-rush.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Metro Rush","description":"Sprint down the tracks, dodge trains, and grab coins in Metro Rush, a free endless runner game on GameLane. Play instantly in your browser with no download.","url":"https://gamelane.app/games/metro-rush.html","image":"https://gamelane.app/assets/og/metro-rush.png","genre":["Arcade","Endless","Runner"],"gamePlatform":["Web browser"],"applicationCategory":"Game","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isPartOf":{"@type":"WebSite","name":"GameLane","url":"https://gamelane.app/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GameLane","item":"https://gamelane.app/"},{"@type":"ListItem","position":2,"name":"Metro Rush","item":"https://gamelane.app/games/metro-rush.html"}]}</script>
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <title>Metro Rush — GameLane</title>
+  
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { width: 100%; height: 100%; overflow: hidden; background: #0a1628; color: #fff; font-family: system-ui, -apple-system, sans-serif; touch-action: none; user-select: none; }
@@ -32,7 +48,7 @@
       opacity: 0; pointer-events: none; transition: opacity 0.3s; z-index: 10; padding: 1.5rem;
     }
     .overlay.show { opacity: 1; pointer-events: auto; }
-    .overlay h2 { font-size: 1.7rem; margin-bottom: 0.35rem; text-shadow: 0 2px 8px rgba(0,0,0,0.5); }
+    .overlay h2, .overlay h1 { font-size: 1.7rem; margin-bottom: 0.35rem; text-shadow: 0 2px 8px rgba(0,0,0,0.5); }
     .overlay p { color: #94a3b8; margin-bottom: 1.2rem; }
     .btn {
       padding: 0.7rem 1.9rem; border: none; border-radius: 999px; cursor: pointer;
@@ -45,7 +61,7 @@
   </style>
 </head>
 <body>
-  <a class="back" href="../index.html">← GameLane</a>
+  <a class="back" href="../index.html" title="Play more free browser games on GameLane">← GameLane</a>
   <div class="hud">
     <div class="chip"><span>SCORE</span><strong id="score">0</strong></div>
     <div class="chip"><span>COINS</span><strong id="coins">0</strong></div>
@@ -54,7 +70,7 @@
   <div id="wrap">
     <canvas id="c" width="480" height="840"></canvas>
     <div class="overlay show" id="ov">
-      <h2 id="ot">Metro Rush</h2>
+      <h1 id="ot">Metro Rush</h1>
       <p id="om">Dodge trains. Grab coins. Stay on the tracks.</p>
       <button class="btn" id="btn">Start Playing</button>
     </div>

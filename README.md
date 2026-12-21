@@ -44,3 +44,9 @@ Thumbnail must be **embedded** as a data URI (not a separate file).
 node scan-games.js
 npx serve .
 ```
+
+## SEO for new games
+
+`node scan-games.js` also refreshes `sitemap.xml` and the static game directory in `index.html`, so new games are linked and included in the sitemap automatically. Keep the top metadata comment (title, description, tags, thumbnail) accurate — it feeds the directory copy and game cards.
+
+Each game page should keep one `<h1>`, a unique `<title>` (60 characters or fewer), a meta description between 120 and 160 characters, and a self-referencing canonical URL as shown on the existing game pages.

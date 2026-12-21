@@ -7,8 +7,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
-<title>Ring Rumble — GameLane</title>
+<meta charset="UTF-8"/>
+  <title>Ring Rumble – Play Free Online Fighting Game | GameLane</title>
+  <meta name="description" content="Step into a one-on-one arena fight in Ring Rumble: punch, kick, and block to KO your rival in this free browser fighting game on GameLane. Play online now." />
+  <link rel="canonical" href="https://gamelane.app/games/ring-rumble.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GameLane" />
+  <meta property="og:title" content="Ring Rumble – Play Free Online Fighting Game | GameLane" />
+  <meta property="og:description" content="Step into a one-on-one arena fight in Ring Rumble: punch, kick, and block to KO your rival in this free browser fighting game on GameLane. Play online now." />
+  <meta property="og:url" content="https://gamelane.app/games/ring-rumble.html" />
+  <meta property="og:image" content="https://gamelane.app/assets/og/ring-rumble.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ring Rumble – Play Free Online Fighting Game | GameLane" />
+  <meta name="twitter:description" content="Step into a one-on-one arena fight in Ring Rumble: punch, kick, and block to KO your rival in this free browser fighting game on GameLane. Play online now." />
+  <meta name="twitter:image" content="https://gamelane.app/assets/og/ring-rumble.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Ring Rumble","description":"Step into a one-on-one arena fight in Ring Rumble: punch, kick, and block to KO your rival in this free browser fighting game on GameLane. Play online now.","url":"https://gamelane.app/games/ring-rumble.html","image":"https://gamelane.app/assets/og/ring-rumble.png","genre":["Action","Fighting"],"gamePlatform":["Web browser"],"applicationCategory":"Game","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isPartOf":{"@type":"WebSite","name":"GameLane","url":"https://gamelane.app/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GameLane","item":"https://gamelane.app/"},{"@type":"ListItem","position":2,"name":"Ring Rumble","item":"https://gamelane.app/games/ring-rumble.html"}]}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100%;height:100%;overflow:hidden;background:#06080d;color:#f0f3f6;font-family:system-ui,sans-serif;touch-action:none;user-select:none}
@@ -23,13 +39,14 @@ canvas{display:block;background:#0a0e17;max-width:100vw;max-height:100vh}
 .controls{position:fixed;bottom:40px;left:0;right:0;display:none;justify-content:center;gap:12px;z-index:12}
 .controls button{width:64px;height:64px;border-radius:16px;border:1px solid #30363d;background:rgba(0,0,0,.5);color:#fff;font-size:1.2rem;font-weight:700}
 @media(pointer:coarse){.controls{display:flex}}
+.overlay h1{font-size:1.6rem;font-weight:700;margin:0 0 .4rem;text-align:center}
 </style>
 </head>
 <body>
-<a class="back" href="../index.html">← GameLane</a>
+<a class="back" href="../index.html" title="Play more free browser games on GameLane">← GameLane</a>
 <div id="wrap">
 <canvas id="c" width="640" height="360"></canvas>
-<div class="overlay show" id="ov"><h2 id="ot">Ring Rumble</h2><p id="om">A/D move · J punch · K kick · L block</p><button class="btn" id="btn">Start Playing</button></div>
+<div class="overlay show" id="ov"><h1 id="ot">Ring Rumble</h1><p id="om">A/D move · J punch · K kick · L block</p><button class="btn" id="btn">Start Playing</button></div>
 </div>
 <div class="controls">
   <button id="bL">←</button><button id="bP">P</button><button id="bK">K</button><button id="bB">B</button><button id="bR">→</button>

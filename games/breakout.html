@@ -8,9 +8,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <title>Breakout – Play Free Online Classic Arcade Game | GameLane</title>
+  <meta name="description" content="Break all the bricks with your paddle and ball in Breakout, a free browser arcade classic on GameLane. Don&#x27;t let the ball fall — play instantly online." />
+  <link rel="canonical" href="https://gamelane.app/games/breakout.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GameLane" />
+  <meta property="og:title" content="Breakout – Play Free Online Classic Arcade Game | GameLane" />
+  <meta property="og:description" content="Break all the bricks with your paddle and ball in Breakout, a free browser arcade classic on GameLane. Don&#x27;t let the ball fall — play instantly online." />
+  <meta property="og:url" content="https://gamelane.app/games/breakout.html" />
+  <meta property="og:image" content="https://gamelane.app/assets/og/breakout.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Breakout – Play Free Online Classic Arcade Game | GameLane" />
+  <meta name="twitter:description" content="Break all the bricks with your paddle and ball in Breakout, a free browser arcade classic on GameLane. Don&#x27;t let the ball fall — play instantly online." />
+  <meta name="twitter:image" content="https://gamelane.app/assets/og/breakout.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Breakout","description":"Break all the bricks with your paddle and ball in Breakout, a free browser arcade classic on GameLane. Don't let the ball fall — play instantly online.","url":"https://gamelane.app/games/breakout.html","image":"https://gamelane.app/assets/og/breakout.png","genre":["Arcade","Classic"],"gamePlatform":["Web browser"],"applicationCategory":"Game","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isPartOf":{"@type":"WebSite","name":"GameLane","url":"https://gamelane.app/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GameLane","item":"https://gamelane.app/"},{"@type":"ListItem","position":2,"name":"Breakout","item":"https://gamelane.app/games/breakout.html"}]}</script>
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <title>Breakout — GameLane</title>
+  
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { width: 100%; height: 100%; overflow: hidden; background: #06080d; color: #f0f3f6; font-family: system-ui, sans-serif; touch-action: none; user-select: none; }
@@ -27,7 +43,7 @@
     @media (orientation: landscape) { canvas { height: min(100vh, 100%); width: auto; max-width: 100vw; } }
     .overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(6,8,13,0.88); backdrop-filter: blur(12px); opacity: 0; pointer-events: none; transition: opacity 0.3s; text-align: center; padding: 1.5rem; z-index: 10; }
     .overlay.show { opacity: 1; pointer-events: auto; }
-    .overlay h2 { font-size: clamp(1.5rem, 5vw, 2rem); font-weight: 700; margin-bottom: 0.4rem; }
+    .overlay h2, .overlay h1 { font-size: clamp(1.5rem, 5vw, 2rem); font-weight: 700; margin-bottom: 0.4rem; }
     .overlay p { color: #8b949e; margin-bottom: 1.4rem; }
     .btn-row { display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
     .btn { padding: 0.75rem 2rem; background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: white; border: none; border-radius: 999px; font-size: 1.05rem; font-weight: 600; cursor: pointer; box-shadow: 0 8px 28px rgba(139,92,246,0.5); }
@@ -36,7 +52,7 @@
   </style>
 </head>
 <body>
-  <a class="back" href="../index.html">← GameLane</a>
+  <a class="back" href="../index.html" title="Play more free browser games on GameLane">← GameLane</a>
   <div class="topbar">
     <div class="stat"><span>SCORE</span><strong id="score">0</strong></div>
     <div class="stat"><span>LIVES</span><strong id="lives">5</strong></div>
@@ -44,7 +60,7 @@
   <div id="game-wrap">
     <canvas id="c" width="800" height="560"></canvas>
     <div class="overlay show" id="overlay">
-      <h2 id="otitle">Breakout</h2>
+      <h1 id="otitle">Breakout</h1>
       <p id="omsg">Break all the bricks.</p>
       <div class="btn-row">
         <button class="btn" id="btn">Play</button>
